@@ -1923,7 +1923,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-18-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На щитке под орлом — герб Удмуртской Республики.",
      "date": ""
     }
@@ -2411,7 +2411,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-37-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На щитке под орлом — герб Ивановской области.",
      "date": ""
     }
@@ -2540,7 +2540,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-42-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На щитке под орлом — герб Кузбасса.",
      "date": ""
     }
@@ -3017,7 +3017,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-60-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На щитке под орлом — голубой гербовый щит Псковской области.",
      "date": ""
     }
@@ -3186,7 +3186,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-67-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На светлом щитке — пушка и птица из герба Смоленской области.",
      "date": ""
     }
@@ -3364,7 +3364,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-74-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На красном щитке под орлом — верблюд из герба Челябинской области.",
      "date": ""
     }
@@ -3480,7 +3480,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-78-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На красном щитке — якоря и скипетр. Под ним вышита многоцветная лента.",
      "date": ""
     }
@@ -3534,7 +3534,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-80-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На щитке под орлом — герб Донецкой Народной Республики.",
      "date": ""
     }
@@ -3668,7 +3668,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/gu-85-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "На щитке под орлом — герб Запорожской области.",
      "date": ""
     }
@@ -4082,7 +4082,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/sp-03-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "В центре — белая лошадь на фоне земного шара. Ниже — надпись «НОГИНСКИЙ» и малая эмблема МЧС в обрамлении ветвей.",
      "date": ""
     }
@@ -4367,7 +4367,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/cn-03-collection-20261201.webp",
      "qty": 1,
-     "donor": "",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "В центре — золотистая эмблема МЧС России. По нижнему краю вышито «ВОЛЖСКИЙ СПАСАТЕЛЬНЫЙ ЦЕНТР».",
      "date": ""
     }
