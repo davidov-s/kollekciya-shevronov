@@ -1518,7 +1518,7 @@ window.COLLECTION = {
     {
      "act": "mchs-280",
      "label": "",
-     "photo": "",
+     "photo": "photos/gu-01-1.webp",
      "qty": 1,
      "donor": "Кулов А",
      "note": "",
