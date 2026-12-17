@@ -4070,7 +4070,7 @@ window.COLLECTION = {
   },
   {
    "id": "СП-03",
-   "section": "special",
+   "section": "centers",
    "name": "Ногинский спасательный центр",
    "region": null,
    "country": "",
