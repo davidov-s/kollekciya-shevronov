@@ -17,7 +17,7 @@ window.COLLECTION = {
    "other": "",
    "cta": "Если у вас есть шевроны для коллекции или вы хотите обменяться — свяжитесь со мной."
   },
-  "rev": "my1jhgru"
+  "rev": "my1jj7na"
  },
  "sections": [
   {
@@ -435,9 +435,9 @@ window.COLLECTION = {
     {
      "act": "mchs-280",
      "label": "",
-     "photo": "photos/ca-01-komogov.webp",
+     "photo": "photos/ca-01-kosogov.webp",
      "qty": 1,
-     "donor": "Комогов",
+     "donor": "Косогов",
      "note": "",
      "date": ""
     }
