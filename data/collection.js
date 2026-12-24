@@ -17,7 +17,7 @@ window.COLLECTION = {
    "other": "",
    "cta": "Если у вас есть шевроны для коллекции или вы хотите обменяться — свяжитесь со мной."
   },
-  "rev": "photos-ad238f1f3037"
+  "rev": "my185y2q"
  },
  "sections": [
   {
@@ -6375,10 +6375,11 @@ window.COLLECTION = {
      "act": "",
      "label": "",
      "photo": "photos/in-35-1.webp",
-     "qty": 1,
+     "qty": 2,
      "donor": "",
      "note": "",
-     "date": ""
+     "date": "",
+     "spare": 1
     }
    ]
   },
