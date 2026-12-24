@@ -17,7 +17,7 @@ window.COLLECTION = {
    "other": "",
    "cta": "Если у вас есть шевроны для коллекции или вы хотите обменяться — свяжитесь со мной."
   },
-  "rev": "my19ho3l"
+  "rev": "my19pquj"
  },
  "sections": [
   {
@@ -6584,7 +6584,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/in-44-1.webp",
      "qty": 1,
-     "donor": "Смыгалин",
+     "donor": "Смыгалин С.Н.",
      "note": "",
      "date": ""
     }
@@ -6607,7 +6607,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/in-45-1.webp",
      "qty": 1,
-     "donor": "Смыгалин",
+     "donor": "Смыгалин С.Н.",
      "note": "",
      "date": ""
     }
