@@ -17,7 +17,7 @@ window.COLLECTION = {
    "other": "",
    "cta": "Если у вас есть шевроны для коллекции или вы хотите обменяться — свяжитесь со мной."
   },
-  "rev": "my1jj7na"
+  "rev": "my1kcdo0"
  },
  "sections": [
   {
@@ -437,7 +437,7 @@ window.COLLECTION = {
      "label": "",
      "photo": "photos/ca-01-kosogov.webp",
      "qty": 1,
-     "donor": "Косогов",
+     "donor": "Курсант уч. гр. 2122 Косогов К.М.",
      "note": "",
      "date": ""
     }
