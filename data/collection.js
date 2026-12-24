@@ -17,7 +17,7 @@ window.COLLECTION = {
    "other": "",
    "cta": "Если у вас есть шевроны для коллекции или вы хотите обменяться — свяжитесь со мной."
   },
-  "rev": "my19uqt9"
+  "rev": "my19zvmm"
  },
  "sections": [
   {
@@ -6608,6 +6608,98 @@ window.COLLECTION = {
      "photo": "photos/in-45-1.webp",
      "qty": 1,
      "donor": "Смыгалин С.Н.",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-46",
+   "section": "foreign",
+   "country": "Австралия",
+   "region": null,
+   "name": "Пожарная бригада Мельбурна",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "На тёмном щите — факел с красным пламенем и два перекрещённых пожарных топора. На круговой ленте вышиты «Metropolitan Fire Brigade» (пожарная бригада городской агломерации) и «Melbourne» (Мельбурн).",
+   "note": "",
+   "url": "",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-46-1.webp",
+     "qty": 1,
+     "donor": "",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-47",
+   "section": "foreign",
+   "country": "Армения",
+   "region": null,
+   "name": "Спасательная служба Армении",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "На сером щите с белой каймой изображены горные вершины и синий треугольник в оранжевом круге. Сверху — «Հայաստան» (Армения) и «Armenia» (Армения), снизу — «Rescue Service» (спасательная служба) и «Փրկարար ծառայություն» (спасательная служба).",
+   "note": "",
+   "url": "",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-47-1.webp",
+     "qty": 1,
+     "donor": "",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-48",
+   "section": "foreign",
+   "country": "Хорватия",
+   "region": null,
+   "name": "Пожарный союз города Загреба",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "На синем поле с красной каймой — крепость с тремя башнями на зелёном холме, звезда и полумесяц. Надпись в две строки — «Vatrogasna zajednica Grada Zagreba» (Пожарный союз города Загреба).",
+   "note": "",
+   "url": "",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-48-1.webp",
+     "qty": 1,
+     "donor": "",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-49",
+   "section": "foreign",
+   "country": "США",
+   "region": null,
+   "name": "Пожарный департамент Эшбернема, Массачусетс",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "На красном пожарном кресте — «Ashburnham» (Эшбернем) и «Fire Dept.» (пожарный департамент). В центре изображены два здания на зелёном холме с подписями «Old Meeting House» (старый дом собраний) и «Powder House» (пороховой склад).",
+   "note": "",
+   "url": "",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-49-1.webp",
+     "qty": 1,
+     "donor": "",
      "note": "",
      "date": ""
     }
