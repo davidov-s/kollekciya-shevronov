@@ -17,7 +17,7 @@ window.COLLECTION = {
    "other": "",
    "cta": "Если у вас есть шевроны для коллекции или вы хотите обменяться — свяжитесь со мной."
   },
-  "rev": "my185y2q"
+  "rev": "my18ty3h"
  },
  "sections": [
   {
@@ -6468,6 +6468,98 @@ window.COLLECTION = {
      "act": "",
      "label": "",
      "photo": "photos/in-39-1.webp",
+     "qty": 1,
+     "donor": "",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-40",
+   "section": "foreign",
+   "country": "Хорватия",
+   "region": null,
+   "name": "Городская пожарная часть Загреба",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "Надпись «Javna vatrogasna postrojba Grada Zagreba». В центре — пожарная каска и герб Загреба в обрамлении золотистого плетёного кольца.",
+   "note": "",
+   "url": "https://vatrogasci.zagreb.hr/default.aspx?id=51",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-40-1.webp",
+     "qty": 1,
+     "donor": "",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-41",
+   "section": "foreign",
+   "country": "США",
+   "region": null,
+   "name": "Бостон, Саут-Энд — Engine 22 «The Alley Cats»",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "Знак команды Engine 22. На фоне кирпичной стены изображён чёрный кот с горящим кончиком хвоста и пожарным рукавом. Надписи «Double Deuce», «Boston South End Jakes», «The Alley Cats» и «Since 1873».",
+   "note": "",
+   "url": "https://bostonfirehistory.org/firehouses/former-firehouses-non-extant/engine-22-132-dartmouth-st-south-end/",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-41-1.webp",
+     "qty": 1,
+     "donor": "",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-42",
+   "section": "foreign",
+   "country": "США",
+   "region": null,
+   "name": "Пожарный департамент Нортгемптона, Массачусетс",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "Тёмный щит с красной каймой и жёлтой надписью «Northampton Fire Dept.». В центре — круглая красная эмблема с лестницей и пожарным инструментом.",
+   "note": "",
+   "url": "https://www.northamptonma.gov/1237/History",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-42-1.webp",
+     "qty": 1,
+     "donor": "",
+     "note": "",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "id": "ИН-43",
+   "section": "foreign",
+   "country": "США",
+   "region": null,
+   "name": "Пожарный департамент Уинтропа, Массачусетс",
+   "kind": "Нашивка",
+   "status": "have",
+   "desc": "Бордовый щит с золотистой каймой. Надпись «Winthrop», ниже — пожарный крест с надписью «Fire Dept.» и пожарным инструментом в центре.",
+   "note": "",
+   "url": "https://www.patchgallery.com/displayimage.php?pid=18369",
+   "variants": [
+    {
+     "act": "",
+     "label": "",
+     "photo": "photos/in-43-1.webp",
      "qty": 1,
      "donor": "",
      "note": "",
